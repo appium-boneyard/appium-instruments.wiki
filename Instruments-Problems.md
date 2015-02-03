@@ -10,3 +10,4 @@ Consumes 100% CPU and hangs | End the instruments process after every test
 Duplicates elements | Sometimes you can filter by visible, appium has limited dedupe
 Unable to find certain elements | No known work around
 Always sleeps 1 second every command | Swizzle out method on iOS simulator, physical devices have no work around
+Impossible to fix instruments bugs | Use KIF/calabash-ios/ios-driver that don't rely exclusively on instruments
