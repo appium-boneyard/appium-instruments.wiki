@@ -12,4 +12,4 @@ Unable to find certain elements | No known work around
 Always sleeps 1 second every command | Swizzle out method on iOS simulator, physical devices have no work around
 Impossible to fix instruments bugs | Use KIF/calabash-ios/ios-driver that don't rely exclusively on instruments
 Large differences between iOS/Xcode versions | No known work around. Complexity passed on to end user.
-Memory leaks | Instruments leaks memory.
+Instruments leaks memory | No known work around
